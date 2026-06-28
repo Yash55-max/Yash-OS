@@ -1,0 +1,54 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   Jenkinsfile
+	modified:   LICENSE
+	modified:   README.md
+	modified:   index.html
+	modified:   package.json
+	deleted:    public/img/logo-portfolio-black.webp
+	deleted:    public/img/logo-portfolio-white.webp
+	modified:   public/robots.txt
+	modified:   public/sitemap.xml
+	modified:   src/components/Footer/FooterRight.vue
+	modified:   src/components/Footer/PelletApp.vue
+	modified:   src/components/Header/Header.vue
+	modified:   src/components/Loading/LoginForm.vue
+	modified:   src/components/Windows/ContactMe.vue
+	modified:   src/components/Windows/Documents/Legal.vue
+	modified:   src/components/Windows/MyCV/MyCV.vue
+	modified:   src/components/Windows/MyCV/ProfileHeader.vue
+	modified:   src/components/Windows/MyProjects.vue
+	modified:   src/components/Windows/Services.vue
+	modified:   src/components/Windows/WindowLeftMenu.vue
+	modified:   src/data/cv-data.json
+	modified:   src/data/header-menu-data.json
+	modified:   src/data/left-menu-data.json
+	modified:   src/data/projects-data.json
+	modified:   src/data/services-data.json
+	modified:   src/data/windows-data.json
+	modified:   src/layouts/DesktopAppsLayout.vue
+	modified:   src/layouts/Window.vue
+	modified:   src/locales/en.json
+	modified:   src/locales/fr.json
+	modified:   src/main.js
+	modified:   src/router/index.js
+	modified:   src/stores/localeStore.js
+	modified:   src/views/Office.vue
+	modified:   vite.config.js
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	edit_logo.py
+	git_status.txt
+	logo_log.txt
+	public/img/logo-portfolio-black.png
+	public/img/logo-portfolio-black.webp.orig
+	public/img/logo-portfolio-white.png
+	public/img/logo-portfolio-white.webp.orig
+	split_log.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")

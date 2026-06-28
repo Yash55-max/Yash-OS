@@ -1,0 +1,247 @@
+{
+  "leftMenuItems": {
+    "default": [
+      {
+        "id": 1,
+        "title": { "en": "System Tasks" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "View system information" },
+            "iconUrl": "/img/icons/side-menu/info-system-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "Add or remove programs" },
+            "iconUrl": "/img/icons/side-menu/programs-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "Change a setting" },
+            "iconUrl": "/img/icons/side-menu/settings-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": { "en": "Other" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "My network places" },
+            "iconUrl": "/img/icons/side-menu/networking-icon.webp",
+            "url": ""
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "My documents" },
+            "iconUrl": "/img/icons/side-menu/documents-icon.webp",
+            "url": ""
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "Shared documents" },
+            "iconUrl": "/img/icons/side-menu/shared-documents-icon.webp",
+            "url": ""
+          },
+          {
+            "id": 4,
+            "subtitle": { "en": "Control panel" },
+            "iconUrl": "/img/icons/side-menu/settings-icon.webp",
+            "url": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": { "en": "Details" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "My Github" },
+            "iconUrl": "/img/icons/side-menu/github-icon.webp",
+            "url": "https://github.com/Yash55-max"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "My LinkedIn" },
+            "iconUrl": "/img/icons/side-menu/linkedin-icon.webp",
+            "url": "https://www.linkedin.com/in/yashwanth-ponnam"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "My Instagram" },
+            "iconUrl": "/img/icons/side-menu/buy-me-a-coffee-icon.webp",
+            "url": "https://www.instagram.com/_.unfav_.yash/"
+          }
+        ]
+      }
+    ],
+    "pictures": [
+      {
+        "id": 1,
+        "title": { "en": "Pictures Tasks" },
+        "iconHeader": "/img/icons/side-menu/image.webp",
+        "bgImage": "/img/icons/pictures/bg-picture-menu.webp",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window-active.webp",
+        "bgColor": "bg-solitude-blue",
+        "headerActive": true,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "View as a slide show" },
+            "iconUrl": "/img/icons/side-menu/screen-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "Order prints online" },
+            "iconUrl": "/img/icons/side-menu/picture-online-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "Print pictures" },
+            "iconUrl": "/img/icons/side-menu/print-picture-icon.webp"
+          },
+          {
+            "id": 4,
+            "subtitle": { "en": "Shop for pictures online" },
+            "iconUrl": "/img/icons/side-menu/picture-online-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": { "en": "File and folder tasks" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "Make a new folder" },
+            "iconUrl": "/img/icons/side-menu/new-folder-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "Publish this folder to the web" },
+            "iconUrl": "/img/icons/side-menu/publish-web-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "Share this folder" },
+            "iconUrl": "/img/icons/side-menu/share-folder-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": { "en": "Other places" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "Shared pictures" },
+            "iconUrl": "/img/icons/side-menu/folder-image-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "My pictures" },
+            "iconUrl": "/img/icons/side-menu/folder-image-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "My computer" },
+            "iconUrl": "/img/icons/side-menu/computer-icon.webp"
+          },
+          {
+            "id": 4,
+            "subtitle": { "en": "My network places" },
+            "iconUrl": "/img/icons/side-menu/networking-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": { "en": "Details" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": []
+      }
+    ],
+    "documents": [
+      {
+        "id": 1,
+        "title": { "en": "File and folder tasks" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "Make a new folder" },
+            "iconUrl": "/img/icons/side-menu/new-folder-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "Publish this folder to the web" },
+            "iconUrl": "/img/icons/side-menu/publish-web-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "Share this folder" },
+            "iconUrl": "/img/icons/side-menu/share-folder-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": { "en": "Other places" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": [
+          {
+            "id": 1,
+            "subtitle": { "en": "Desktop" },
+            "iconUrl": "/img/icons/side-menu/board-icon.webp"
+          },
+          {
+            "id": 2,
+            "subtitle": { "en": "Shared documents" },
+            "iconUrl": "/img/icons/side-menu/shared-documents-icon.webp"
+          },
+          {
+            "id": 3,
+            "subtitle": { "en": "My computer" },
+            "iconUrl": "/img/icons/side-menu/computer-icon.webp"
+          },
+          {
+            "id": 4,
+            "subtitle": { "en": "My network places" },
+            "iconUrl": "/img/icons/side-menu/networking-icon.webp"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": { "en": "Details" },
+        "bgColor": "bg-window-menu-card",
+        "iconSrc": "/img/icons/side-menu/top-icon-card-window.webp",
+        "headerActive": false,
+        "subtasks": []
+      }
+    ]
+  }
+}

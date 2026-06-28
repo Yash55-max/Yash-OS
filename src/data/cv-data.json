@@ -1,0 +1,39 @@
+{
+  "education": [
+    {
+      "degree": "B.TECH COMPUTER SCIENCE - DATA SCIENCE",
+      "institution": "Kakinada Institute of Engineering and Technology, Kakinada, Andhra Pradesh",
+      "year": "Ongoing"
+    }
+  ],
+  "workExperience": [
+    {
+      "jobTitle": "DATA SCIENCE INTERN",
+      "company": "Cognifyz Technologies · Internship",
+      "year": "Jan 2026 — Feb 2026",
+      "responsibilities": [
+        "Owned Python-based data cleaning and exploratory analysis workflows",
+        "Surfaced dataset quality issues through notebook reporting",
+        "Compared baseline ML models to communicate precision/recall trade-offs"
+      ]
+    },
+    {
+      "jobTitle": "PYTHON PROGRAMMING INTERN",
+      "company": "VaultofCodes · Internship",
+      "year": "Dec 2025 — Jan 2026",
+      "responsibilities": [
+        "Developed automated scripts and Python-based applications",
+        "Focused on core programming logic and software efficiency"
+      ]
+    },
+    {
+      "jobTitle": "TECHNICAL TRAINING & SIMULATIONS",
+      "company": "Edunet Foundation · Microsoft / IBM partner programs",
+      "year": "Nov 2024 — Aug 2025",
+      "responsibilities": [
+        "Completed tracks covering Azure fundamentals, AI literacy, and cloud tooling",
+        "Hands-on simulations and certification preparation in cloud technologies"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "categories": [
+    {
+      "name": { "en": "Languages" },
+      "services": [
+        {
+          "name": { "en": "Python" },
+          "description": { "en": "High-level programming language optimized for readability, data science, and backend scripting." },
+          "icon": "services/script-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Data cleaning and exploratory analysis",
+              "Machine learning model development",
+              "Automation scripts and scripting pipelines",
+              "FastAPI backend web service development",
+              "Jupyter Notebook workflow orchestration"
+            ]
+          },
+          "projects": ["BTC Regime Analysis", "FlowSync AI", "FairHire AI", "PathDiverge", "Vote Saathi", "Media Muse", "Smart StockBot", "Performance Tracker", "EventSync"]
+        },
+        {
+          "name": { "en": "SQL" },
+          "description": { "en": "Standard language for storing, manipulating, and retrieving data in relational databases." },
+          "icon": "projects/homeserver-icon.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Relational database schema design",
+              "Complex queries using joins, aggregations, and subqueries",
+              "Query optimization and indexing execution plans",
+              "Data warehousing analytics on BigQuery",
+              "SQLite lightweight file database management"
+            ]
+          },
+          "projects": ["Vote Saathi", "Performance Tracker"]
+        },
+        {
+          "name": { "en": "JavaScript" },
+          "description": { "en": "Core programming language of the web for building interactive frontend client-side experiences." },
+          "icon": "services/script-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Interactive UI and dynamic DOM manipulation",
+              "Asynchronous programming (Promises, Async/Await)",
+              "Modern frontend frameworks integrations",
+              "Event-driven functional components"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "Vote Saathi", "Last Signal", "Decidr", "Smart StockBot", "Performance Tracker", "EventSync"]
+        },
+        {
+          "name": { "en": "TypeScript" },
+          "description": { "en": "Strict syntactical superset of JavaScript adding optional static typing for scalable development." },
+          "icon": "services/script-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Static type-checking for early bug detection",
+              "Interface and type abstractions for code maintainability",
+              "Strict typing integrations in React and Vue applications",
+              "IDE tooling support with advanced autocompletion"
+            ]
+          },
+          "projects": ["FlowSync AI", "Vote Saathi"]
+        },
+        {
+          "name": { "en": "Bash" },
+          "description": { "en": "Unix shell command language for scripting, command-line operations, and workflow automation." },
+          "icon": "cmd-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "System administration task automation",
+              "File system bulk processing and manipulation",
+              "Execution shell scripts for deployment configurations",
+              "Environment setup and dev server automation"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "R" },
+          "description": { "en": "Programming language and free software environment for statistical computing and graphics." },
+          "icon": "services/script-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Statistical analysis and model fitting",
+              "Data visualization via ggplot2 library",
+              "Exploratory data analysis reports",
+              "Data frames manipulation and cleaning"
+            ]
+          },
+          "projects": []
+        }
+      ]
+    },
+    {
+      "name": { "en": "Data & ML" },
+      "services": [
+        {
+          "name": { "en": "Scikit-learn" },
+          "description": { "en": "Machine learning library in Python providing simple and efficient tools for data analysis." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Predictive modeling with classification and regression algorithms",
+              "Model evaluation using cross-validation and confusion matrices",
+              "Feature preprocessing, scaling, and transformation pipelines",
+              "Clustering models and dimensionality reduction techniques"
+            ]
+          },
+          "projects": ["FairHire AI"]
+        },
+        {
+          "name": { "en": "Fairlearn" },
+          "description": { "en": "Python package that empowers developers of artificial intelligence systems to assess and mitigate unfairness." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "AI model demographic parity assessment",
+              "Mitigation of disparate impact across sensitive groups",
+              "Fairness metric visualization and reporting",
+              "Equalized odds constraints tuning in predictors"
+            ]
+          },
+          "projects": ["FairHire AI"]
+        },
+        {
+          "name": { "en": "SHAP" },
+          "description": { "en": "Game theoretic approach to explain the outputs of any machine learning model using Shapley values." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Feature importance attribution computations",
+              "Local explanation plots for individual predictions",
+              "Global model dependency and summary charts",
+              "Interpretation of complex ensemble and neural models"
+            ]
+          },
+          "projects": ["FairHire AI"]
+        },
+        {
+          "name": { "en": "NumPy" },
+          "description": { "en": "Fundamental package for scientific computing in Python, providing powerful N-dimensional array processing." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "High-performance multidimensional array operations",
+              "Vectorized computations for math and logic workflows",
+              "Linear algebra, Fourier transform, and random number utilities",
+              "Memory-efficient data storage structures for algorithms"
+            ]
+          },
+          "projects": ["BTC Regime Analysis", "PathDiverge", "FairHire AI"]
+        },
+        {
+          "name": { "en": "Pandas" },
+          "description": { "en": "Python data analysis library providing fast, flexible, and expressive data structures like DataFrames." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Data manipulation using DataFrames and Series",
+              "Handling of missing, messy, and unformatted datasets",
+              "Time-series parsing, resampling, and window operations",
+              "Merging, joining, grouping, and aggregating tables"
+            ]
+          },
+          "projects": ["BTC Regime Analysis"]
+        }
+      ]
+    },
+    {
+      "name": { "en": "CI/CD & Cloud" },
+      "services": [
+        {
+          "name": { "en": "GitHub Actions" },
+          "description": { "en": "Continuous integration and continuous delivery platform that allows you to automate your build, test, and deployment pipeline." },
+          "icon": "services/pipeline-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Continuous Integration pipeline configuration via YAML",
+              "Automated application test suites execution on commit",
+              "Deployment automation to cloud staging environments",
+              "Workflow triggers based on repository actions"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "Docker" },
+          "description": { "en": "Platform designed to help developers create, deploy, and run applications by using containers." },
+          "icon": "services/docker-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Application packaging into portable container images",
+              "Docker Compose setups for multi-container orchestration",
+              "Multi-stage Dockerfile configurations for optimized builds",
+              "Isolating development and production environments"
+            ]
+          },
+          "projects": ["FlowSync AI"]
+        },
+        {
+          "name": { "en": "Kestra Orchestration" },
+          "description": { "en": "Declarative, event-driven orchestrator designed to build, run, and monitor complex data pipelines." },
+          "icon": "services/pipeline-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Orchestration of complex python script workflows",
+              "Declarative YAML schedule and task definition",
+              "Event-driven workflow triggers and error alert notifications",
+              "Data transfer pipeline monitoring and logging"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "Google Cloud" },
+          "description": { "en": "Suite of cloud computing services offered by Google that runs on the same infrastructure as Google products." },
+          "icon": "services/antenna-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Serverless container deployments using Google Cloud Run",
+              "Object storage management in Google Cloud Storage buckets",
+              "Identity and Access Management (IAM) role configurations",
+              "GCP BigQuery setup and optimization"
+            ]
+          },
+          "projects": ["FlowSync AI", "Vote Saathi"]
+        },
+        {
+          "name": { "en": "Firebase" },
+          "description": { "en": "Google app development platform that provides backend services like database, hosting, and auth." },
+          "icon": "services/antenna-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Real-time NoSQL database configuration with Firestore",
+              "Secure production frontend deployment on Firebase Hosting",
+              "User registration and verification setup via Firebase Auth",
+              "Serverless backend logic via Firebase Cloud Functions"
+            ]
+          },
+          "projects": ["FairHire AI", "Vote Saathi", "Last Signal"]
+        }
+      ]
+    },
+    {
+      "name": { "en": "Systems & DB" },
+      "services": [
+        {
+          "name": { "en": "Linux" },
+          "description": { "en": "Open-source family of Unix-like operating systems based on the Linux kernel." },
+          "icon": "cmd-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Terminal navigation and basic scripting commands",
+              "System performance, memory, and process monitoring",
+              "User rights, directory structures, and permission controls",
+              "Secure shell (SSH) remote server connection setup"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "REST APIs" },
+          "description": { "en": "Architectural style for designing distributed web service interfaces via standard HTTP." },
+          "icon": "services/antenna-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "RESTful endpoint planning and routing design",
+              "HTTP methods (GET, POST, PUT, DELETE) implementation",
+              "JSON serialization, parsing, and payload validation",
+              "API authentication configurations (JWT, Bearer Tokens)"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "Vote Saathi", "Media Muse"]
+        },
+        {
+          "name": { "en": "PostgreSQL" },
+          "description": { "en": "Advanced, enterprise-class open-source relational database supporting SQL and JSON querying." },
+          "icon": "projects/homeserver-icon.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Relational data modeling and schema normalization",
+              "Writing performant joints, aggregates, and CTE queries",
+              "Indices creation and EXPLAIN analysis for speed checks",
+              "Strict transaction isolations and ACID compliance"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "MongoDB" },
+          "description": { "en": "Source-available, document-oriented NoSQL database system utilizing JSON-like document structures." },
+          "icon": "projects/homeserver-icon.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Flexible document-based schema design",
+              "Complex queries via the MongoDB Aggregation Pipeline",
+              "CRUD operations handling on nested structures",
+              "Query optimization via compound index definitions"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "BigQuery" },
+          "description": { "en": "Serverless, cost-effective, and multicloud data warehouse built to execute fast analytics queries on petabytes of data." },
+          "icon": "projects/homeserver-icon.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Analyzing massive datasets with performant SQL queries",
+              "Table partitioning and clustering optimization to lower costs",
+              "Integrating data imports with Python and GCP storage platforms",
+              "Data analysis dashboard source configuration"
+            ]
+          },
+          "projects": ["Vote Saathi"]
+        },
+        {
+          "name": { "en": "Firestore" },
+          "description": { "en": "Cloud-hosted NoSQL document database that allows direct synchronization of client data." },
+          "icon": "projects/homeserver-icon.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Dynamic document and subcollection layout organization",
+              "Real-time listener setup for immediate UI feedback",
+              "Client-side protection rules database configuration",
+              "Offline capability cache management in browsers"
+            ]
+          },
+          "projects": ["FairHire AI", "Vote Saathi", "Last Signal"]
+        }
+      ]
+    },
+    {
+      "name": { "en": "Tools & Dev" },
+      "services": [
+        {
+          "name": { "en": "Git" },
+          "description": { "en": "Distributed version control system designed to track changes in source code during development." },
+          "icon": "services/website-maintenance-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Source control tracking via commits and branches",
+              "Resolving merge conflicts and code rebase operations",
+              "Stashing changes, checking diffs, and managing tags",
+              "Collaboration history lookup and checkout rollbacks"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "BTC Regime Analysis", "Vote Saathi", "Last Signal", "Decidr", "Media Muse", "Smart StockBot", "Performance Tracker", "EventSync"]
+        },
+        {
+          "name": { "en": "GitHub" },
+          "description": { "en": "Cloud-based hosting service for Git repositories offering collaborative features like review and deployment." },
+          "icon": "services/website-maintenance-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Remote repository hosting and branch rules setup",
+              "Pull Request creation, management, and review flow",
+              "Code review feedback, issue tickets, and milestone tracking",
+              "Markdown documentation creation via README files"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "BTC Regime Analysis", "Vote Saathi", "Last Signal", "Decidr", "Media Muse", "Smart StockBot", "Performance Tracker", "EventSync"]
+        },
+        {
+          "name": { "en": "Claude Code" },
+          "description": { "en": "Agentic AI coding assistant designed to assist in codebase refactoring, debugging, and programming tasks." },
+          "icon": "services/automation-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Context-aware codebase queries and logic explanations",
+              "AI-driven automated bug fixes and optimizations",
+              "Fast prototype script generation",
+              "Refactoring blocks of code while maintaining compatibility"
+            ]
+          },
+          "projects": []
+        },
+        {
+          "name": { "en": "VS Code" },
+          "description": { "en": "Extensible and lightweight source-code editor optimized for modern web development workflows." },
+          "icon": "notepad/notepad-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Workspace workspaces and multi-root setups configuration",
+              "Debugging configurations via launch.json tasks",
+              "Git and source control integrated features management",
+              "Productivity boost with custom theme and extension setups"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "BTC Regime Analysis", "Vote Saathi", "Last Signal", "Decidr", "Media Muse", "Smart StockBot", "Performance Tracker", "EventSync"]
+        },
+        {
+          "name": { "en": "Postman" },
+          "description": { "en": "API platform that simplifies every step of building an API and streamlines collaboration." },
+          "icon": "services/antenna-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Constructing API requests to query local and live hosts",
+              "Configuring environment variables for easy endpoint switching",
+              "Running collections and automated endpoint assertion tests",
+              "Documenting endpoints for front-end integration handoffs"
+            ]
+          },
+          "projects": ["FlowSync AI", "FairHire AI", "PathDiverge", "Vote Saathi", "Media Muse"]
+        },
+        {
+          "name": { "en": "Vercel" },
+          "description": { "en": "Cloud platform for serverless deployment and static site hosting integrated with frontend workflows." },
+          "icon": "services/pwa-icon-lg.webp",
+          "price": "",
+          "duration": { "en": "" },
+          "features": {
+            "en": [
+              "Deploying Next.js, React, and Python serverless endpoints",
+              "Automating preview builds on GitHub commits",
+              "DNS, custom domain routing, and SSL configurations",
+              "Monitoring metrics, serverless logs, and analytics"
+            ]
+          },
+          "projects": ["PathDiverge", "Media Muse", "Smart StockBot", "Performance Tracker"]
+        }
+      ]
+    }
+  ]
+}

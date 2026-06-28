@@ -1,0 +1,168 @@
+{
+  "categories": [
+    {
+      "name": "Featured Projects",
+      "projects": [
+        {
+          "name": "FlowSync AI",
+          "icon": "projects/folder-flowsync-icon.webp",
+          "title": "FlowSync AI — Crowd Intelligence Platform",
+          "date": "2025",
+          "type": "Crowd Intelligence Platform",
+          "description": "Built a real-time routing and queue monitoring platform for large venues, combining density signals, route recommendations, and operator alerts to support 100,000+ attendee scenarios.",
+          "tech": ["React", "TypeScript", "FastAPI", "Google Maps", "Cloud Run"],
+          "demo": "https://flowsync-frontend-796656775802.asia-south1.run.app",
+          "github": "https://github.com/Yash55-max/FlowSync-AI",
+          "componentName": "FlowSyncContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "FairHire AI",
+          "icon": "projects/folder-fairhire-icon.webp",
+          "title": "FairHire AI — AI Ethics Platform",
+          "date": "2025",
+          "type": "AI Ethics Platform",
+          "description": "Built a bias-mitigation pipeline using Fairlearn to optimize demographic parity across tabular candidate data. Integrated SHAP for model explainability graphs via a FastAPI backend.",
+          "tech": ["React 19", "FastAPI", "Gemini API", "Firebase", "SHAP"],
+          "demo": "https://fairhire-67f38.web.app",
+          "github": "https://github.com/Yash55-max/FairHire-AI",
+          "componentName": "FairHireContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "PathDiverge",
+          "icon": "projects/folder-pathdiverge-icon.webp",
+          "title": "PathDiverge — Simulation Platform",
+          "date": "2025",
+          "type": "Simulation Platform",
+          "description": "Developed a full-stack simulation engine running 2,500+ Monte Carlo trajectories per execution request using NumPy vectorized operations to map probabilistic state transitions.",
+          "tech": ["FastAPI", "React", "NumPy", "Recharts"],
+          "demo": "https://path-diverge.vercel.app/",
+          "github": "https://github.com/Yash55-max/PathDiverge",
+          "componentName": "PathDivergeContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "BTC Regime Analysis",
+          "icon": "projects/folder-btc-icon.webp",
+          "title": "BTC Regime Analysis — Quantitative Finance",
+          "date": "2025",
+          "type": "Quantitative Finance",
+          "description": "Built a Bitcoin regime-detection workflow that evaluates dual-window signals and adaptive exposure scaling through zero-lookahead backtests on historical price series.",
+          "tech": ["Python", "NumPy", "Pandas", "Matplotlib"],
+          "demo": "#",
+          "github": "https://github.com/Yash55-max/Btc-Regime-Analysis",
+          "componentName": "BtcRegimeContent",
+          "isFocus": false,
+          "isActive": false
+        }
+      ]
+    },
+    {
+      "name": "Project Archive",
+      "projects": [
+        {
+          "name": "Vote Saathi",
+          "icon": "projects/folder-votesaathi-icon.webp",
+          "title": "Vote Saathi — Civic Tech Platform",
+          "date": "2025",
+          "type": "Civic Tech Platform",
+          "description": "Engineered a location-aware election assistance platform for voter guidance and booth lookup, optimizing API latency through backend TTL caching and strict Firestore query limits.",
+          "tech": ["Next.js 15", "FastAPI", "Gemini API", "Firebase", "BigQuery"],
+          "demo": "#",
+          "github": "https://github.com/Yash55-max/Vote-Saathi",
+          "componentName": "VoteSaathiContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Last Signal",
+          "icon": "projects/folder-lastsignal-icon.webp",
+          "title": "Last Signal — Realtime PWA",
+          "date": "2025",
+          "type": "Realtime PWA",
+          "description": "Anonymous, time-boxed 1:1 chat that only opens during 'signal windows' like low battery or late-night hours, built for calm, intentional conversations.",
+          "tech": ["React 19", "Firebase", "Framer Motion", "PWA"],
+          "demo": "https://last-signal-605b1.web.app/",
+          "github": "https://github.com/Yash55-max/Last-Signal",
+          "componentName": "LastSignalContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Decidr",
+          "icon": "projects/folder-decidr-icon.webp",
+          "title": "Decidr — AI Decision Platform",
+          "date": "2025",
+          "type": "AI Decision Platform",
+          "description": "AI-powered decision intelligence platform combining data analysis, machine learning, and intelligent reasoning to help users make smarter, data-driven decisions.",
+          "tech": ["JavaScript", "React", "AI/ML", "Data Analysis"],
+          "demo": "#",
+          "github": "https://github.com/Yash55-max/Decidr",
+          "componentName": "DecidrContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Media Muse",
+          "icon": "projects/folder-mediamuse-icon.webp",
+          "title": "Media Muse — AI Music Web App",
+          "date": "2025",
+          "type": "AI Music Web App",
+          "description": "AI-powered music recommendation platform integrating Spotify and Gemini APIs for personalized user experiences.",
+          "tech": ["Python", "Gemini API", "Spotify API", "PWA"],
+          "demo": "https://media-muse.vercel.app/",
+          "github": "https://github.com/Yash55-max/Media-Muse",
+          "componentName": "MediaMuseContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Smart StockBot",
+          "icon": "projects/folder-stockbot-icon.webp",
+          "title": "Smart StockBot — Inventory System",
+          "date": "2025",
+          "type": "Inventory System",
+          "description": "AI-powered web system designed to automate stock tracking and sales monitoring for retail use cases.",
+          "tech": ["Python", "JavaScript", "Automation", "CSV"],
+          "demo": "https://stock-bot-two.vercel.app/",
+          "github": "https://github.com/Yash55-max/StockBot",
+          "componentName": "StockBotContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "Performance Tracker",
+          "icon": "projects/folder-perftracker-icon.webp",
+          "title": "Performance Tracker — Educational Analytics",
+          "date": "2024",
+          "type": "Educational Analytics",
+          "description": "Comprehensive Flask-based platform for student performance tracking, featuring automated analytics, data export, and dark/light theme switching.",
+          "tech": ["Flask", "SQLite", "Python", "JavaScript"],
+          "demo": "https://student-performance-tracker-delta.vercel.app/",
+          "github": "https://github.com/Yash55-max",
+          "componentName": "PerfTrackerContent",
+          "isFocus": false,
+          "isActive": false
+        },
+        {
+          "name": "EventSync",
+          "icon": "projects/folder-eventsync-icon.webp",
+          "title": "EventSync — Management Platform",
+          "date": "2024",
+          "type": "Management Platform",
+          "description": "Full-stack event management system built to simplify creation, registration, and participant tracking.",
+          "tech": ["Python", "HTML5", "CSS3", "JavaScript"],
+          "demo": "#",
+          "github": "https://github.com/Yash55-max/EventSynce",
+          "componentName": "EventSyncContent",
+          "isFocus": false,
+          "isActive": false
+        }
+      ]
+    }
+  ]
+}

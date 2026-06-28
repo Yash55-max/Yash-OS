@@ -1,0 +1,9 @@
+Starting PNG to WEBP conversion...
+Successfully converted d:\Projects\Yash-OS\portfolio\public\img\logo-portfolio-white.png to d:\Projects\Yash-OS\portfolio\public\img\logo-portfolio-white.webp
+Successfully converted d:\Projects\Yash-OS\portfolio\public\img\logo-portfolio-black.png to d:\Projects\Yash-OS\portfolio\public\img\logo-portfolio-black.webp
+
+Verifying output WebP files:
+  White WebP: OK (Size: 658x379)
+  Black WebP: OK (Size: 658x379)
+
+Completed PNG to WEBP conversion!

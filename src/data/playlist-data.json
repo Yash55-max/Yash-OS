@@ -1,0 +1,191 @@
+{
+  "name": "Portfolio Playlist",
+  "images": [
+    {
+      "url": "https://mosaic.scdn.co/640/ab67616d00001e020ae4f4d42e4a09f3a29f64adab67616d00001e022d564195ed3dd7b70d64862cab67616d00001e024aa538a481e67131c214135aab67616d00001e028863bc11d2aa12b54f5aeb36"
+    }
+  ],
+  "external_urls": {
+    "spotify": "https://open.spotify.com/playlist/5qWMfNa3oHy1ivVRmQCHLw"
+  },
+  "tracks": {
+    "items": [
+      {
+        "id": "0VjIjW4GlUZAMYd2vXMi3b",
+        "name": "Blinding Lights",
+        "album": {
+          "name": "After Hours",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b",
+            "deezer": "https://www.deezer.com/us/track/891223122"
+          }
+        },
+        "artists": [
+          {
+            "name": "The Weeknd"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 200000
+      },
+      {
+        "id": "5nujrmhLynf4yMoMtj8AQF",
+        "name": "Levitating (feat. DaBaby)",
+        "album": {
+          "name": "Future Nostalgia",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048514aa538a481e67131c214135a"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/5nujrmhLynf4yMoMtj8AQF",
+            "deezer": "https://www.deezer.com/us/track/1125211992"
+          }
+        },
+        "artists": [
+          {
+            "name": "Dua Lipa"
+          },
+          {
+            "name": "DaBaby"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 203000
+      },
+      {
+        "id": "48QmG1dfvMuYLxMPt7KSRA",
+        "name": "No Lie",
+        "album": {
+          "name": "Mad Love The Prequel",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048512d564195ed3dd7b70d64862c"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/48QmG1dfvMuYLxMPt7KSRA",
+            "deezer": "https://www.deezer.com/us/track/139396342"
+          }
+        },
+        "artists": [
+          {
+            "name": "Sean Paul"
+          },
+          {
+            "name": "Dua Lipa"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 221000
+      },
+      {
+        "id": "0ct6r3EGTcMLPtrXHDvVjc",
+        "name": "The Nights",
+        "album": {
+          "name": "The Days / Nights",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048510ae4f4d42e4a09f3a29f64ad"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/0ct6r3EGTcMLPtrXHDvVjc",
+            "deezer": "https://www.deezer.com/us/track/92147322"
+          }
+        },
+        "artists": [
+          {
+            "name": "Avicii"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 176000
+      },
+      {
+        "id": "06KyNuuMOX1ROXRhj787tj",
+        "name": "We Don't Talk Anymore (feat. Selena Gomez)",
+        "album": {
+          "name": "Nine Track Mind",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d00004851633a2d775747bccfbcb17a45"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/06KyNuuMOX1ROXRhj787tj",
+            "deezer": "https://www.deezer.com/us/track/118027732"
+          }
+        },
+        "artists": [
+          {
+            "name": "Charlie Puth"
+          },
+          {
+            "name": "Selena Gomez"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 217000
+      },
+      {
+        "id": "64p6ua7zpf66s62StC2QLv",
+        "name": "Bad Boy (feat. Luana Kiara)",
+        "album": {
+          "name": "Bad Boy (feat. Luana Kiara)",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/64p6ua7zpf66s62StC2QLv",
+            "deezer": "https://www.deezer.com/us/track/568853762"
+          }
+        },
+        "artists": [
+          {
+            "name": "Raaban"
+          },
+          {
+            "name": "Tungevaag"
+          },
+          {
+            "name": "Luana Kiara"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 190000
+      },
+      {
+        "id": "5cF0dROlMOK5uNZtivgu50",
+        "name": "Attention",
+        "album": {
+          "name": "Voicenotes",
+          "images": [
+            {
+              "url": "https://i.scdn.co/image/ab67616d000048518863bc11d2aa12b54f5aeb36"
+            }
+          ],
+          "external_urls": {
+            "spotify": "https://open.spotify.com/track/5cF0dROlMOK5uNZtivgu50",
+            "deezer": "https://www.deezer.com/us/track/355152861"
+          }
+        },
+        "artists": [
+          {
+            "name": "Charlie Puth"
+          }
+        ],
+        "added_at": "2026-06-28T18:00:00Z",
+        "duration_ms": 208000
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "menuHeaderItems": {
+    "default": {
+      "en": ["File", "Edit", "View", "Tools"]
+    },
+    "minesweeper": {
+      "en": ["Game", "Help"]
+    },
+    "notepad": {
+      "en": ["File", "Edit", "View", "Help"]
+    },
+    "images": {
+      "en": ["File", "Edit", "Favorites", "Tools", "Help"]
+    },
+    "documents": {
+      "en": ["File", "Edit", "View", "Favorites", "Tools", "Help"]
+    },
+    "contact": {
+      "en": ["File", "Edit", "View", "Insert", "Format", "Tools", "Message", "Help"]
+    },
+    "none": {
+      "en": []
+    }
+  }
+}
