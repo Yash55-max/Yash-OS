@@ -4,7 +4,7 @@ export const useVolumeStore = defineStore('volume', {
   state: () => {
     let volume = parseFloat(localStorage.getItem('volume'))
     if (isNaN(volume)) {
-      volume = 0.2
+      volume = 0.6
       localStorage.setItem('volume', volume.toString())
     }
     return {

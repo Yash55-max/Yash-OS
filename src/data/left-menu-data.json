@@ -42,7 +42,7 @@
             "id": 2,
             "subtitle": { "en": "My documents" },
             "iconUrl": "/img/icons/side-menu/documents-icon.webp",
-            "url": ""
+            "windowId": "documents"
           },
           {
             "id": 3,
@@ -162,7 +162,8 @@
           {
             "id": 3,
             "subtitle": { "en": "My computer" },
-            "iconUrl": "/img/icons/side-menu/computer-icon.webp"
+            "iconUrl": "/img/icons/side-menu/computer-icon.webp",
+            "windowId": "myComputer"
           },
           {
             "id": 4,
@@ -225,12 +226,14 @@
           {
             "id": 3,
             "subtitle": { "en": "My computer" },
-            "iconUrl": "/img/icons/side-menu/computer-icon.webp"
+            "iconUrl": "/img/icons/side-menu/computer-icon.webp",
+            "windowId": "myComputer"
           },
           {
             "id": 4,
             "subtitle": { "en": "My network places" },
-            "iconUrl": "/img/icons/side-menu/networking-icon.webp"
+            "iconUrl": "/img/icons/side-menu/computer-icon.webp",
+            "windowId": "myComputer"
           }
         ]
       },

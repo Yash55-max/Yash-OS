@@ -23,8 +23,8 @@ module.exports = {
         'trebuchet-pixel': ['Trebuchet MS pixelated', 'sans-serif'],
       },
       backgroundImage: ({
-        'profile-pic': "url('/img/profile-picture.webp')",
-        'office-pic': "url('/img/office-picture.webp')",
+        'profile-pic': "url('/img/profile-picture.png')",
+        'office-pic': "url('/img/windows-10-90-s-retro.jpg')",
         'window-picture': "url('/img/icons/pictures/bg-picture.webp')",
         'window-white': 'linear-gradient(to right, rgb(237, 237, 229) 0%, rgb(237, 232, 205) 100%)',
         'header-window-active': 'linear-gradient(rgb(0, 88, 238) 0%, rgb(53, 147, 255) 4%, rgb(40, 142, 255) 6%, rgb(18, 125, 255) 8%, rgb(3, 111, 252) 10%, rgb(2, 98, 238) 14%, rgb(0, 87, 229) 20%, rgb(0, 84, 227) 24%, rgb(0, 85, 235) 56%, rgb(0, 91, 245) 66%, rgb(2, 106, 254) 76%, rgb(0, 98, 239) 86%, rgb(0, 82, 214) 92%, rgb(0, 64, 171) 94%, rgb(0, 48, 146) 100%)',

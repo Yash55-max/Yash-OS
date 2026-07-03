@@ -17,7 +17,7 @@
           <span class="text-lg">🔄</span>
           <span class="text-xxs">Refresh</span>
         </button>
-        <button @click="loadPage('yash-portal')" class="flex flex-col items-center justify-center w-10 h-11 border border-transparent hover:border-gray-400 hover:bg-[#e1dfd3] rounded-sm cursor-pointer">
+        <button @click="loadPage('retro-google')" class="flex flex-col items-center justify-center w-10 h-11 border border-transparent hover:border-gray-400 hover:bg-[#e1dfd3] rounded-sm cursor-pointer">
           <span class="text-lg">🏠</span>
           <span class="text-xxs">Home</span>
         </button>
@@ -71,7 +71,7 @@
         <!-- Profile card -->
         <div class="border-2 border-dashed border-cyan-500 p-4 max-w-md w-full mb-6 bg-black text-[#0f0] rounded">
           <div class="flex flex-col sm:flex-row items-center gap-4">
-            <img src="/img/profile-picture.webp" alt="Profile" class="w-16 h-16 border-2 border-[#0f0] rounded-full" />
+            <img src="/img/profile-picture.png" alt="Profile" class="w-16 h-16 object-cover border-2 border-[#0f0] rounded-full" />
             <div class="text-center sm:text-left">
               <h2 class="text-xs font-bold text-yellow-400">Yashwanth Ponnam</h2>
               <p class="text-xxs text-gray-300">Data Science & AI/ML Enthusiast</p>
@@ -223,10 +223,10 @@ const openWindow = (windowId) => {
 }
 
 // Navigation History
-const activePage = ref('yash-portal')
-const currentUrl = ref('http://yashwanth.net')
-const addressInput = ref('http://yashwanth.net')
-const history = ref(['yash-portal'])
+const activePage = ref('retro-google')
+const currentUrl = ref('http://google2001.net')
+const addressInput = ref('http://google2001.net')
+const history = ref(['retro-google'])
 const historyIndex = ref(0)
 const showBookmarks = ref(false)
 
@@ -409,6 +409,7 @@ const submitGuestEntry = () => {
 .line-clamp-2 {
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }

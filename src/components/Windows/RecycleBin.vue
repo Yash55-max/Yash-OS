@@ -133,20 +133,25 @@ Exception: JitteryHandsException: Unable to type code.
 Dumped thread stack. System restarted in calm, low-caffeine mode.`
   },
   {
-    name: 'french_translations.old',
-    content: `==========================================
-DÉPRÉCIÉ: Fichiers de Traduction Française
-==========================================
+    name: 'rejected_ideas.txt',
+    content: `REJECTED PROJECT IDEAS — v1.0
+==============================
+Date: 2025-12-01
+Status: Permanently shelved
 
-Date: 2026-06-28
-Motif: Suppression complète à la demande de l'utilisateur.
+1. "AutoGPT but worse" — Scrapped after realizing it would just browse
+   Reddit and report back nothing useful.
 
-Supprimé du référentiel:
-- 'Bonjour' -> Remplacé par 'Hello'
-- 'Compétences' -> Remplacé par 'Skills'
-- 'Projets' -> Remplacé par 'Projects'
+2. "AI that writes my CV" — Rejected. The AI kept listing 'breathing'
+   as a core competency.
 
-Tout a été nettoyé et ré-écrit dans la seule et unique langue de Shakespeare.`
+3. "Blockchain-based attendance system" — Deprecated.
+   Nobody asked. Ever.
+
+4. "Sentiment analysis of my own code comments" — Result was
+   consistently: FRUSTRATED.
+
+Final decision: Stick to projects that actually ship.`
   },
   {
     name: 'distractions.log',
@@ -191,6 +196,7 @@ const restoreAll = () => {
 .line-clamp-2 {
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }

@@ -41,7 +41,7 @@ const props = defineProps({
     type: Array,
     required: true
   },
-  trackToggled: String
+  trackToggled: [String, Object]
 })
 
 const volumeStore = useVolumeStore()
@@ -63,7 +63,9 @@ const trackFileMap = {
 
 const getAudioFile = (trackId) => {
   const mappedId = trackFileMap[trackId] || trackId
-  return '/musics/' + mappedId + '.mp3'
+  const newTrackIds = Object.keys(trackFileMap)
+  const isNewTrack = newTrackIds.includes(trackId)
+  return '/musics/' + mappedId + (isNewTrack ? '.m4a' : '.mp3')
 }
 
 const updateCurrentTime = () => {
@@ -152,7 +154,11 @@ function formatTime(ms) {
 // watch the  trackToggled prop to play the track if it's different from the current track
 watch(
   () => props.trackToggled,
-  (newTrack) => {
+  (newTrackObj) => {
+    if (!newTrackObj) return
+    const newTrack = typeof newTrackObj === 'object' ? newTrackObj.id : newTrackObj
+    if (!newTrack) return
+
     if (newTrack !== currentTrack.value.id) {
       const currentAudioFile = getAudioFile(currentTrack.value.id)
       volumeStore.pauseAudio(currentAudioFile)
@@ -165,10 +171,15 @@ watch(
 
       currentTrack.value = props.playlist.find((track) => track.id === newTrack)
       const newAudioFile = getAudioFile(currentTrack.value.id)
-      if (isPlaying.value) {
-        volumeStore.playAudio(newAudioFile)
-        audioElement = volumeStore.audioElements[newAudioFile]
-        audioElement.addEventListener('timeupdate', updateCurrentTime)
+      
+      isPlaying.value = true
+      volumeStore.playAudio(newAudioFile)
+      audioElement = volumeStore.audioElements[newAudioFile]
+      audioElement.addEventListener('timeupdate', updateCurrentTime)
+    } else {
+      // Same track clicked - if it is paused, play it!
+      if (!isPlaying.value) {
+        togglePlay()
       }
     }
   }

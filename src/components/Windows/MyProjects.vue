@@ -5,13 +5,17 @@ import { useGoBackStore } from '@/stores/goBackStore'
 
 import projectData from '@/data/projects-data.json'
 import WindowLeftMenu from '@/components/Windows/WindowLeftMenu.vue'
-import HomeserverContent from '@/components/Windows/MyProjects/HomeserverContent.vue'
-import ClenchContent from '@/components/Windows/MyProjects/ClenchContent.vue'
-import LogmaContent from '@/components/Windows/MyProjects/LogmaContent.vue'
-import PangaiaContent from '@/components/Windows/MyProjects/PangaiaContent.vue'
-import FannyContent from './MyProjects/FannyContent.vue'
-import Emc2Content from './MyProjects/Emc2Content.vue'
-import AidellaContent from './MyProjects/AidellaContent.vue'
+import FlowSyncContent from '@/components/Windows/MyProjects/FlowSyncContent.vue'
+import FairHireContent from '@/components/Windows/MyProjects/FairHireContent.vue'
+import PathDivergeContent from '@/components/Windows/MyProjects/PathDivergeContent.vue'
+import BtcRegimeContent from '@/components/Windows/MyProjects/BtcRegimeContent.vue'
+import VoteSaathiContent from '@/components/Windows/MyProjects/VoteSaathiContent.vue'
+import LastSignalContent from '@/components/Windows/MyProjects/LastSignalContent.vue'
+import DecidrContent from '@/components/Windows/MyProjects/DecidrContent.vue'
+import MediaMuseContent from '@/components/Windows/MyProjects/MediaMuseContent.vue'
+import StockBotContent from '@/components/Windows/MyProjects/StockBotContent.vue'
+import PerfTrackerContent from '@/components/Windows/MyProjects/PerfTrackerContent.vue'
+import EventSyncContent from '@/components/Windows/MyProjects/EventSyncContent.vue'
 
 const props = defineProps({
   leftMenuType: String
@@ -74,13 +78,17 @@ const closeAllProjects = () => {
 
 // Map of component names to component objects
 const componentMap = {
-  HomeserverContent,
-  ClenchContent,
-  LogmaContent,
-  PangaiaContent,
-  Emc2Content,
-  FannyContent,
-  AidellaContent
+  FlowSyncContent,
+  FairHireContent,
+  PathDivergeContent,
+  BtcRegimeContent,
+  VoteSaathiContent,
+  LastSignalContent,
+  DecidrContent,
+  MediaMuseContent,
+  StockBotContent,
+  PerfTrackerContent,
+  EventSyncContent
 }
 
 // Computed property that returns the component object based on the componentName of the selected project

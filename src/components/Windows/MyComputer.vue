@@ -33,7 +33,7 @@
           <div>
             <h3 class="font-bold border-b border-gray-200 pb-0.5 text-blue-900 text-xxs uppercase tracking-wider">System:</h3>
             <p class="mt-1 pl-2">Yash-OS Professional</p>
-            <p class="pl-2">Version 2026.6.28</p>
+            <p class="pl-2">{{ osVersion }}</p>
             <p class="pl-2">Service Pack AI (Llama & Gemini API Integration)</p>
           </div>
 
@@ -195,10 +195,15 @@
 </template>
 
 <script setup>
-import { ref, reactive, inject } from 'vue'
+import { ref, reactive, inject, computed } from 'vue'
 
 const tabs = ['General', 'Specs', 'Device Manager']
 const activeTab = ref('General')
+
+const osVersion = computed(() => {
+  const d = new Date()
+  return `Version ${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}`
+})
 
 const expandedDevices = reactive({
   cpu: true,

@@ -218,7 +218,7 @@
     "title": { "en": "Terminal" },
     "subtitle": { "en": "Run commands using the terminal" },
     "imgSrc": "/img/icons/cmd-icon-lg.webp",
-    "onDesktop": false,
+    "onDesktop": true,
     "resizable": true,
     "windowsHeaderLogo": false,
     "isSearchVisible": true,

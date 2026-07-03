@@ -120,7 +120,7 @@ import playlistData from '@/data/playlist-data.json'
 
 const localeStore = useLocaleStore()
 
-const selectedTrack = ref('')
+const selectedTrack = ref(null)
 const loading = ref(true)
 const playlist = ref({})
 
@@ -154,7 +154,7 @@ const formatDuration = (durationMs) => {
 }
 
 function playTrack(id) {
-  selectedTrack.value = id
+  selectedTrack.value = { id, timestamp: Date.now() }
 }
 
 function formatDate(date) {

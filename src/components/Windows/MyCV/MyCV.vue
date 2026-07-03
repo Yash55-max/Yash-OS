@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { computed } from 'vue'
 import { useLocaleStore } from '@/stores/localeStore'
 import ProfileHeader from './ProfileHeader.vue'
 import EducationItem from './EducationItem.vue'
@@ -7,14 +7,19 @@ import cvData from '@/data/cv-data.json'
 import WorkExperienceItem from './WorkExperienceItem.vue'
 
 const localeStore = useLocaleStore()
-const birthdate = new Date(1999, 8, 23) // September 23, 1999 8 is the month index starting at 0
-const today = new Date()
-let age = ref(today.getFullYear() - birthdate.getFullYear())
+const birthdate = new Date(1999, 8, 23) // September 23, 1999
 
-// Adjust age if the current date has not passed the birthdate in the current year
-if (today.getMonth() < birthdate.getMonth() || (today.getMonth() === birthdate.getMonth() && today.getDate() < birthdate.getDate())) {
-  age.value--
-}
+const age = computed(() => {
+  const today = new Date()
+  let years = today.getFullYear() - birthdate.getFullYear()
+  if (
+    today.getMonth() < birthdate.getMonth() ||
+    (today.getMonth() === birthdate.getMonth() && today.getDate() < birthdate.getDate())
+  ) {
+    years--
+  }
+  return years
+})
 
 const currentLocale = computed(() => localeStore.currentLocale)
 

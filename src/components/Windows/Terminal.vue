@@ -32,7 +32,7 @@
 </template>
 
 <script setup>
-import { ref, nextTick, onUnmounted } from 'vue'
+import { ref, nextTick, onMounted, onUnmounted } from 'vue'
 import { useRouter } from 'vue-router'
 import { useConnectionStore } from '@/stores/connectionStore'
 import terminalData from '@/data/terminal-data.json'
@@ -53,6 +53,8 @@ const availableCommands = [
   'sudo',
   'rm',
   'matrix',
+  'whoami',
+  'projects',
   'cat bio.txt',
   'git status'
 ]
@@ -157,7 +159,9 @@ const executeCommand = async () => {
   } else if (lowerCmd === 'get-disk') {
     output = terminalData.diskinfo.result
   } else if (lowerCmd === 'dir') {
-    output = terminalData.dir.result + '\n2026-06-28  18:00            412 bio.txt\n2026-06-28  18:00             25 distractions.log'
+    const now = new Date()
+    const dateStr = now.toLocaleDateString('en-GB').replace(/\//g, '-') + '  ' + now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })
+    output = terminalData.dir.result + `\n${dateStr}            412 bio.txt\n${dateStr}             25 distractions.log`
   } else if (lowerCmd === 'ipconfig') {
     output = terminalData.ipconfig.result
   } else if (lowerCmd === 'sudo' || lowerCmd === 'rm') {
@@ -168,6 +172,10 @@ const executeCommand = async () => {
     setTimeout(() => {
       router.push('/')
     }, 2000)
+  } else if (lowerCmd === 'whoami') {
+    output = `Yashwanth Ponnam\nB.Tech Data Science — KIET, Kakinada, AP\nRole    : AI/ML Developer & Data Scientist\nGitHub  : https://github.com/Yash55-max\nLinkedIn: https://linkedin.com/in/yashwanth-ponnam`
+  } else if (lowerCmd === 'projects') {
+    output = `My Projects\n-----------\n[Featured]\n  1. FlowSync AI       — Crowd Intelligence Platform\n  2. FairHire AI       — AI Ethics & Bias Mitigation\n  3. PathDiverge       — Monte Carlo Simulation Engine\n  4. BTC Regime Analysis — Quantitative Finance\n\n[Archive]\n  5. Vote Saathi       — Civic Tech Platform\n  6. Last Signal       — Realtime PWA\n  7. Decidr            — AI Decision Platform\n  8. Media Muse        — AI Music Recommendation\n  9. Smart StockBot    — Inventory System\n 10. Performance Tracker — Educational Analytics\n 11. EventSync        — Event Management System\n\nOpen 'My Projects' from the desktop for details.`
   } else if (lowerCmd === 'matrix') {
     startMatrixRain()
     currentCommand.value = ''
@@ -177,7 +185,7 @@ const executeCommand = async () => {
     if (!filename) {
       output = 'Usage: cat <filename> (e.g. cat bio.txt)'
     } else if (filename.toLowerCase() === 'bio.txt') {
-      output = `YASHWANTH PONNAM\n-----------------\nB.Tech Data Science student & AI/ML Enthusiast\n\n- Focus: Machine Learning, Data Analytics, Quantitative Finance\n- Technical Stack: Python, SQL, JS, TS, Scikit-learn, GCP, Docker, Firebase\n- Bio: Passionate about designing robust statistical workflows and serverless API backends.\n\nType 'help' to see other commands.`
+      output = `YASHWANTH PONNAM\n-----------------\nB.Tech Data Science student & AI/ML Enthusiast\n\n- Focus: Machine Learning, Data Analytics, Quantitative Finance\n- Stack : Python, SQL, JS, TS, Scikit-learn, GCP, Docker, Firebase\n- Bio   : Passionate about building robust ML pipelines and serverless backends.\n\nGitHub  : https://github.com/Yash55-max\nLinkedIn: https://linkedin.com/in/yashwanth-ponnam\n\nType 'help' to see other commands.`
     } else if (filename.toLowerCase() === 'distractions.log') {
       output = 'Blocked domains:\n1. youtube.com\n2. twitter.com\n3. reddit.com'
     } else {
@@ -188,7 +196,7 @@ const executeCommand = async () => {
     if (!sub) {
       output = 'Usage: git <command> (e.g. git status)'
     } else if (sub.toLowerCase() === 'status') {
-      output = `On branch main\nYour branch is up to date with 'origin/main'.\n\nChanges not staged for commit:\n  (use "git add <file>..." to update what will be committed)\n  (use "git restore <file>..." to discard changes in working directory)\n\tmodified:   src/data/playlist-data.json\n\tmodified:   src/data/services-data.json\n\tmodified:   src/components/Windows/Services.vue\n\nno changes added to commit (use "git add" and/or "git commit -a")`
+      output = `On branch main\nYour branch is up to date with 'origin/main'.\n\nChanges not staged for commit:\n  (use "git add <file>..." to update what will be committed)\n  (use "git restore <file>..." to discard changes in working directory)\n\tmodified:   src/components/Loading/Step2Loading.vue\n\tmodified:   src/components/Windows/Music/Player.vue\n\tmodified:   src/data/terminal-data.json\n\tmodified:   src/data/playlist-data.json\n\nno changes added to commit (use "git add" and/or "git commit -a")`
     } else {
       output = `git: '${sub}' is not a git command. See 'git --help'.`
     }
@@ -251,4 +259,10 @@ const scrollToBottom = () => {
     terminalContainer.value.scrollTop = terminalContainer.value.scrollHeight
   }
 }
+
+onMounted(() => {
+  nextTick(() => {
+    focusInput()
+  })
+})
 </script>

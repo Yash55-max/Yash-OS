@@ -1,8 +1,9 @@
 <script setup>
-import { computed, ref, watchEffect } from 'vue'
+import { computed, inject, ref, watchEffect } from 'vue'
 import { useLocaleStore } from '@/stores/localeStore'
 
 const emit = defineEmits()
+const openWindow = inject('openWindow', null)
 
 const props = defineProps({
   entities: {
@@ -25,6 +26,23 @@ const toggleEffect = (selectedEntity) => {
   localEntities.value.forEach((entity) => {
     entity.isActive = entity.id === selectedEntity.id
   })
+}
+
+const handleDesktopClick = (entity) => {
+  if (entity.id === 'terminal' && openWindow) {
+    localEntities.value.forEach((e) => {
+      e.isActive = false
+    })
+    openWindow('terminal')
+    return
+  }
+
+  if (isMobile.value) {
+    removeFilterAndToggle(entity)
+    return
+  }
+
+  toggleEffect(entity)
 }
 
 const removeFilterAndToggle = (entity) => {
@@ -66,7 +84,7 @@ window.addEventListener('click', (e) => {
         v-for="entity in desktopEntities"
         :key="entity.id"
         class="flex flex-col gap-2 items-center w-full cursor-pointer"
-        @click="isMobile ? removeFilterAndToggle(entity) : toggleEffect(entity)"
+        @click="handleDesktopClick(entity)"
         @dblclick="!isMobile && removeFilterAndToggle(entity)"
         :class="{ active: entity.isActive }"
       >

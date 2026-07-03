@@ -1,5 +1,5 @@
 <script setup>
-import { computed } from 'vue'
+import { inject, computed } from 'vue'
 import { useLocaleStore } from '@/stores/localeStore'
 import leftMenuData from '@/data/left-menu-data.json'
 
@@ -11,13 +11,14 @@ const props = defineProps({
 const localeStore = useLocaleStore()
 const currentLocale = computed(() => localeStore.currentLocale)
 const leftMenu = leftMenuData.leftMenuItems[props.leftMenuType]
+const openWindow = inject('openWindow', null)
 
 const getLocalizedTitle = (item) => {
-  return item.title['en'] || item.title
+  return item.title[currentLocale.value] || item.title.en || item.title
 }
 
 const getLocalizedSubtitle = (subtask) => {
-  return subtask.subtitle['en'] || subtask.subtitle
+  return subtask.subtitle[currentLocale.value] || subtask.subtitle.en || subtask.subtitle
 }
 </script>
 
@@ -67,6 +68,15 @@ const getLocalizedSubtitle = (subtask) => {
           <img :src="subtask.iconUrl" :alt="subtask.subtitle" class="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
           <p class="font-light text-xxs-mobile md:text-xxs">{{ getLocalizedSubtitle(subtask) }}</p>
         </a>
+        <button
+          v-else-if="subtask.windowId && openWindow"
+          type="button"
+          @click="openWindow(subtask.windowId)"
+          class="flex w-full flex-row items-center gap-1 cursor-pointer text-left hover:underline hover:text-heroic-blue"
+        >
+          <img :src="subtask.iconUrl" :alt="subtask.subtitle" class="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
+          <p class="font-light text-xxs-mobile md:text-xxs">{{ getLocalizedSubtitle(subtask) }}</p>
+        </button>
         <div v-else class="flex flex-row items-center gap-1 cursor-pointer hover:underline hover:text-heroic-blue">
           <img :src="subtask.iconUrl" :alt="subtask.subtitle" class="w-2.5 h-2.5 sm:w-3.5 sm:h-3.5" />
           <p class="font-light text-xxs-mobile md:text-xxs">{{ getLocalizedSubtitle(subtask) }}</p>
